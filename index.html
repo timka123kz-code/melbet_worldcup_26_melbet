@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заряжай на ЧМ 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="MelBet">
+    <meta name="description" content="Ставь на Чемпионат Мира 2026 с MelBet!">
+</head>
+<body>
+    <div class="app-header">
+        <img src="icons/app-icon-192.png" alt="MelBet Icon" class="app-icon">
+        <div class="app-info">
+            <h1>Заряжай на ЧМ 2026</h1>
+            <p class="developer">MelBet</p>
+            <button id="installButton" class="install-button">Установить</button>
+        </div>
+    </div>
+    <div class="app-details">
+        <div class="rating">4.9 ★ (5067 отзывов)</div>
+        <div class="age-rating">Возраст 18+</div>
+        <div class="category">Игры</div>
+    </div>
+    <div class="screenshots">
+        <img src="images/screenshot1.jpg" alt="Screenshot 1">
+        <img src="images/screenshot2.jpg" alt="Screenshot 2">
+    </div>
+    <div class="description">
+        <h2>Описание</h2>
+        <p>Приготовьтесь к Чемпионату Мира 2026! Делайте ставки на любимые команды, следите за результатами в реальном времени и выигрывайте крупные призы. Установите приложение MelBet и окунитесь в мир спортивного азарта!</p>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        if (\'serviceWorker\' in navigator) {
+            window.addEventListener(\'load\', () => {
+                navigator.serviceWorker.register(\'/service-worker.js\')
+                    .then(registration => {
+                        console.log(\'Service Worker registered:\', registration);
+                    })
+                    .catch(error => {
+                        console.error(\'Service Worker registration failed:\', error);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
